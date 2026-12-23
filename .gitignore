@@ -1,0 +1,14 @@
+venv/
+.venv/
+__pycache__/
+*.py[cod]
+.env
+.env.*
+!.env.example
+node_modules/
+dist/
+logs/
+.pytest_cache/
+
+_SentriX_recovery_backup/
+_SentriX_restore_staging/

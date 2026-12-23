@@ -1,0 +1,11 @@
+/* SentriX AI Custom Animations & Grid helpers */
+.sentrix-grid {
+  display: grid;
+  grid-template-columns: 240px 1fr;
+}
+
+@media (max-width: 1024px) {
+  .sentrix-grid {
+    grid-template-columns: 1fr;
+  }
+}

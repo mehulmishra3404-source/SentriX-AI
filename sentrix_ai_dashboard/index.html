@@ -1,0 +1,42 @@
+<!doctype html>
+<html lang="en" class="dark">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="theme-color" content="#060911" />
+    <title>SentriX AI — Semantic Security Control Layer for LLM-Integrated Applications</title>
+    <link rel="stylesheet" href="./assets/index-CE8ZsRxD.css" />
+    <style>
+      body {
+        background-color: #060911;
+        color: #e2e8f0;
+      }
+    </style>
+  </head>
+  <body class="bg-[#060911] text-slate-100 antialiased selection:bg-cyan-500/30 selection:text-cyan-200">
+    <div id="root"></div>
+
+    <script type="module">
+      // Auto-detect environment: Vite Dev Server vs VS Code Live Server
+      const isViteDev = window.location.port === '5173' || 
+                        Boolean(window.__vite_plugin_react_preamble_installed__) ||
+                        window.location.search.includes('vite=true');
+
+      if (isViteDev) {
+        import('/src/main.jsx').catch(() => loadBundle());
+      } else {
+        loadBundle();
+      }
+
+      function loadBundle() {
+        if (!document.getElementById('sentrix-bundle')) {
+          const script = document.createElement('script');
+          script.id = 'sentrix-bundle';
+          script.type = 'module';
+          script.src = './assets/index-goXYavcH.js';
+          document.body.appendChild(script);
+        }
+      }
+    </script>
+  </body>
+</html>
